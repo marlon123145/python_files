@@ -1,0 +1,34 @@
+Datos: 
+
+usuario:
+36: años
+chanchito: hombre
+
+informacion: perro salchicha
+
+edad = 10
+cantidad = 10
+
+x = "chanchito"
+animal = "chanchito"
+menu = "chanchito"
+hola mundo = "chanchito feliz"
+
+tipos de datos:
+
+animal = "chanchito" => string
+edad = 36 => integer 
+harina = 0.5 => float
+caracter = "a" => char
+casado = true => boolean
+
+Ejemplos:
+
+holamundo = "chanchito feliz" => string
+juegos = 12 => integer
+calzado = 10.5 => float
+cansado = true => boolean
+# Definición de variables
+
+
+
